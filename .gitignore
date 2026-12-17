@@ -1,0 +1,12 @@
+bin/Checks.exe
+bin/Preview.exe
+*.bak
+*.tmp
+*.pdb
+.vs/
+obj/
+~$*
+journal.xml
+demo.xml
+own.mode
+
